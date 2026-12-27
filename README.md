@@ -11,6 +11,8 @@ A tiny, dependency-free jump-feel module for 2D platformers. Instead of guessing
   <a href="https://hocheung5.gumroad.com/l/2d-platformer-feel-tuner-lab/LAUNCH" target="_blank" rel="noopener">Pro Pack: 10 Presets + Full Controllers ($4.99 w/ Code LAUNCH, Reg. $6.99)</a>
 </p>
 
+<p align="center"><a href="https://p054007089.itch.io/2d-platformer-feel-tuner-lab" target="_blank" rel="noopener"><img src="https://img.itch.zone/aW1nLzM1MDA2ODEzLmdpZg==/original/EaPpdF.gif" alt="2D Platformer Feel Tuner Animated Preview" width="630" /></a></p>
+
 ## The Math
 
 ```text
