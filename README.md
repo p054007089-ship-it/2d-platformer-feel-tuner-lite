@@ -8,7 +8,7 @@ A tiny, dependency-free jump-feel module for 2D platformers. Instead of guessing
 <p align="center">
   <strong><a href="https://p054007089.itch.io/2d-platformer-feel-tuner-lab" target="_blank" rel="noopener">▶ Play the Free Browser Feel Lab on itch.io (Zero Signup)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://hocheung5.gumroad.com/l/2d-platformer-feel-tuner-lab/LAUNCH" target="_blank" rel="noopener">Pro Pack: 10 Presets + Full Controllers ($4.99 w/ Code LAUNCH, Reg. $6.99)</a>
+  <a href="https://p054007089.itch.io/2d-platformer-feel-tuner-lab" target="_blank" rel="noopener">Pro Pack: 10 Presets + Full Controllers ($4.99 on itch.io)</a>
 </p>
 
 <p align="center"><a href="https://p054007089.itch.io/2d-platformer-feel-tuner-lab" target="_blank" rel="noopener"><img src="https://img.itch.zone/aW1nLzM1MDA2ODEzLmdpZg==/original/EaPpdF.gif" alt="2D Platformer Feel Tuner Animated Preview" width="630" /></a></p>
@@ -37,7 +37,7 @@ Pick a jump height and how long the player should take to reach the top. Gravity
 
 ## Free Lite vs. Optional Pro Pack
 
-| Capability | This Free Repo (MIT) | [Pro Pack ($4.99 w/ `LAUNCH`, Reg. $6.99)](https://hocheung5.gumroad.com/l/2d-platformer-feel-tuner-lab/LAUNCH) |
+| Capability | This Free Repo (MIT) | [Pro Pack ($4.99 on itch.io)](https://p054007089.itch.io/2d-platformer-feel-tuner-lab) |
 | :--- | :---: | :---: |
 | Derived gravity, coyote time, jump buffer, jump cut | Included | Included |
 | 10 generic feel presets (Crisp Precision, Snappy Action, Heavy Weighted, Ice, Zero-G and more) | — | **Included** |
